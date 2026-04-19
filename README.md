@@ -12,8 +12,13 @@ Legajo: 234.085-9
 -  El anime (pero no le digan a nadie)
 -  Dibujar
 
+
 #### Lo que espero de la materia:
 - **QUIERO APRENDER A PROGRAMAR AAAAAAAAAAAAA** (entender mejor la programacion)
+
+#### Respondiendo a mis issues (gracias <3)
+- Pelicula que recomiendo: la vi hace no mucho, "No Country For Old Men", te vas a incomodar mucho con un personaje...
+- El nombre de mi bebe--> "Nami" (por One Piece :D)
 
 #### Foto:
 ![Mi gato](amor-de-mi-vida.jfif)
